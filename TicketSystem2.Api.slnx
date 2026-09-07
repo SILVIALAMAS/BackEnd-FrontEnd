@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/FrontEnd/">
+    <File Path="index.html" />
+  </Folder>
+  <Folder Name="/FrontEnd/css/">
+    <File Path="styles.css" />
+  </Folder>
+  <Folder Name="/FrontEnd/js/">
+    <File Path="api.js" />
+    <File Path="app.js" />
+  </Folder>
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="TicketSystem2.Api/TicketSystem2.Api.csproj" />
+</Solution>

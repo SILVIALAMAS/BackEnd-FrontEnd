@@ -1,0 +1,28 @@
+#-------------ARCHIVOS DE COMPILACION-------
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+#-------------CONFIGURACION PRIVADA-----------
+appsettings.Local.json
+appsettings.Development.json
+*.pubxml
+*.publishsettings
+#-------------VS CODE/VISUAL STUDIO -----------
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+#-------BASE DE DATOS /TEMPORALES---------------
+*.mdf
+*.ldf
+*.db
+*.sqlite
+#-------------OTROS-------------------------------
+node_modules/
+dist/
+*.bak
+*.tmp

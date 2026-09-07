@@ -1,0 +1,373 @@
+﻿/* ==============================================
+   🔧 RESETEO GENERAL Y ESTILOS BASE
+   ============================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #f0f0f0;
+}
+
+.oculto {
+    display: none !important;
+}
+
+/* ==============================================
+   🎬 ENCABEZADO — Cabecera del cine
+   ============================================== */
+.cabecera {
+    background: linear-gradient(90deg, #e94560, #ff6b6b);
+    padding: 1.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+    .cabecera h1 {
+        font-size: 2.5rem;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+.subtitulo {
+    color: #fef0f0;
+    font-style: italic;
+    margin-top: 0.3rem;
+}
+
+/* ==============================================
+   📦 CONTENEDOR PRINCIPAL
+   ============================================== */
+.contenedor-principal {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+h2 {
+    color: #ffd700;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #ffd700;
+    padding-bottom: 0.5rem;
+}
+
+h3, h4 {
+    color: #ffd700;
+    margin-bottom: 0.8rem;
+}
+
+/* ==============================================
+   ⬅️ BOTÓN VOLVER
+   ============================================== */
+.btn-volver {
+    background: transparent;
+    color: #ff6b6b;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+    .btn-volver:hover {
+        color: #ff8585;
+    }
+
+/* ==============================================
+   📋 SECCIÓN EVENTOS — Tarjetas y Grid
+   ============================================== */
+.grid-eventos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.tarjeta-evento {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .tarjeta-evento:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 24px rgba(233, 69, 96, 0.25);
+        border-color: #e94560;
+    }
+
+.descripcion {
+    color: #b0b0b0;
+    font-style: italic;
+    margin-bottom: 0.8rem;
+}
+
+/* ==============================================
+   🎟️ BOTÓN ELEGIR (en tarjeta de evento)
+   ============================================== */
+.btn.elegir {
+    background: linear-gradient(90deg, #e94560, #ff6b6b);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.7rem 1.2rem;
+    width: 100%;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+    .btn.elegir:hover {
+        background: linear-gradient(90deg, #ff6b6b, #ff8585);
+        transform: scale(1.02);
+    }
+
+/* ==============================================
+   🏛️ SECCIÓN SECTORES — Tarjetas y Grid
+   ============================================== */
+.grid-sectores {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.tarjeta-sector {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .tarjeta-sector:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 24px rgba(78, 205, 196, 0.25);
+        border-color: #4ecdc4;
+    }
+
+/* ==============================================
+   💺 BOTÓN VER ASIENTOS (en tarjeta de sector)
+   ============================================== */
+.btn.ver-asientos {
+    background: linear-gradient(90deg, #4ecdc4, #44a08d);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.7rem 1.2rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+    .btn.ver-asientos:hover {
+        background: linear-gradient(90deg, #5cd0c8, #52b89f);
+        transform: scale(1.02);
+    }
+
+/* ==============================================
+   ⏱️ CONTADOR DE TIEMPO — 5 minutos
+   ============================================== */
+#contador-tiempo {
+    background: rgba(255, 215, 0, 0.15);
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1.5rem 0;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffd700;
+    transition: all 0.3s ease;
+}
+
+    #contador-tiempo.urgente {
+        background: rgba(255, 0, 0, 0.2);
+        border-color: #ff4444;
+        color: #ff4444;
+        animation: parpadeo 1s infinite;
+    }
+
+@keyframes parpadeo {
+    50% {
+        opacity: 0.6;
+    }
+}
+
+.texto-tiempo {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+/* ==============================================
+   💺 GRILLA DE ASIENTOS — Filas y asientos
+   ============================================== */
+.grilla-asientos {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.fila-asientos {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    justify-content: center;
+}
+
+.numero-fila {
+    width: 60px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+/* ==============================================
+   🟢 ASIENTO — Disponible
+   ============================================== */
+.asiento.disponible {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px 6px 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background: #2ecc71;
+    color: #000;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+    .asiento.disponible:hover {
+        background: #27ae60;
+        transform: scale(1.1);
+    }
+
+/* ==============================================
+   ⚫ ASIENTO — Ocupado
+   ============================================== */
+.asiento.ocupado {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px 6px 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background: #7f8c8d;
+    color: #444;
+    cursor: not-allowed;
+    opacity: 0.6;
+    border: none;
+}
+
+/* ==============================================
+   🟡 ASIENTO — Seleccionado
+   ============================================== */
+.asiento.seleccionado {
+    background: #ffd700;
+    color: #000;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
+    transform: scale(1.15);
+}
+
+/* ==============================================
+   ✅❌ BOTONES DE ACCIÓN — Confirmar y Cancelar
+   ============================================== */
+.acciones-reserva {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ✅ BOTÓN CONFIRMAR / RESERVAR */
+.btn.confirmar {
+    background: linear-gradient(90deg, #27ae60, #2ecc71);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+    .btn.confirmar:hover {
+        background: linear-gradient(90deg, #2ecc71, #58d68d);
+        transform: scale(1.05);
+    }
+
+    .btn.confirmar:disabled {
+        background: #555;
+        cursor: not-allowed;
+        opacity: 0.5;
+        transform: none;
+    }
+
+/* ❌ BOTÓN CANCELAR / RECHAZAR */
+.btn.rechazar {
+    background: linear-gradient(90deg, #c0392b, #e74c3c);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+    .btn.rechazar:hover {
+        background: linear-gradient(90deg, #e74c3c, #ec7063);
+        transform: scale(1.05);
+    }
+
+/* ==============================================
+   📍 PIE DE PÁGINA — Footer con dirección
+   ============================================== */
+.pie-pagina {
+    background: #0f0f1a;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+    border-top: 2px solid #e94560;
+    color: #aaa;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* ==============================================
+   📢 MENSAJES — Cargando y Error
+   ============================================== */
+.cargando {
+    text-align: center;
+    color: #aaa;
+    padding: 2rem;
+}
+
+.error {
+    color: #ff6b6b;
+    background: rgba(255,0,0,0.1);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #ff6b6b;
+}

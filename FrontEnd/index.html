@@ -1,0 +1,73 @@
+﻿<!-- @format -->
+
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>CINEPLEX- Sistemas de reservas</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!--Encabezado - nombre del cine-->
+    <header>
+      <h1>CINEPLEX</h1>
+      <h2>Sistemas de reservas</h2>
+      <p class="subtitulo">Tu mejor experiencia de entretenimiento</p>
+    </header>
+    <main class="contenedor-principal">
+      <!--PASO 1 :LISTA DE EVENTOS-->
+      <section id="seccion-eventos">
+        <h2>Eventos Disponibles</h2>
+        <div id="lista-eventos" class="grid-eventos">
+          <p class="cargando">Cargando eventos...</p>
+        </div>
+      </section>
+      <!---PASO 2 : SECTORES DEL EVENTO-->
+      <section id="seccion-sectores" class="oculto">
+        <button class="btn-volver" id="btn-volver-eventos">
+          ← Volver a eventos>
+        </button>
+
+        <h2 id="titulo-evento-sectores"></h2>
+        <div id="lista-sectores" class="grid-sectores">
+          <p class="cargando">Cargando sectores...</p>
+        </div>
+      </section>
+      <!--PASO 3: ASIENTOS DEL SECTOR : OCULTO AL INICIO-->
+      <section id="seccion-asientos" class="oculto">
+        <button class="btn-volver" id="btn-volver-sectores">
+          ← Volver a sectores
+        </button>
+        <h3 id="titulo-sector-asientos"></h3>
+        <!--CONTADOR DE 5 MINUTOS, APARECE ACA-->
+        <div id="contador-tiempo" class="oculto">
+          <p class="texto-tiempo">
+            Tiempo restante: <span id="tiempo-restante">5:00</span>
+          </p>
+        </div>
+        <div id="grilla-asientos" class="grilla-asientos">
+          <p class="cargando">Cargando asientos...</p>
+        </div>
+        <!--BOTONES DE ACCION :ACEPTAR/RECHAZAR-->
+        <div id="botones-accion" class="botones-accion">
+          <button id="btn-confirmar-reserva" class="btn-aceptar">
+            Aceptar y reservar
+          </button>
+          <button id="btn-cancelar-reserva" class="btn-cancelar">
+            Cancelar reserva
+          </button>
+        </div>
+      </section>
+    </main>
+    <!--Pie de página-->
+    <footer>
+      <p>Telefono: 1125344335 contacto@cineplex.com</p>
+      <p>Dirección: Av. 9 de Julio 1234, Buenos Aires</p>
+      <p>&copy; 2023 CINEPLEX. Todos los derechos reservados.</p>
+    </footer>
+    <!--SCRIPTS--TODA LA LOGICA VA ACA (EN ARCHIVOS SEPARADOS)-->
+    <script type="module" src="js/api.js"></script>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
