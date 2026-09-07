@@ -1,3 +1,4 @@
+## LEERME EN CODIGO. SE VERA MEJOR LA ESTRUCTURA DEL PROYECTO---GRACIAS!!!
 ## TicketSystem2-Sistema de Reservas de Entradas
 
 Proyecto completo de sistema de reservas de entradas para cine /eventos , desarrollado con 
