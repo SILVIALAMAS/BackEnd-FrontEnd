@@ -1,52 +1,148 @@
-## LEERME EN CODIGO. SE VERA MEJOR LA ESTRUCTURA DEL PROYECTO---GRACIAS!!!
-## TicketSystem2-Sistema de Reservas de Entradas
+🎬 TicketSystem2 — Cineplex | Sistema de Reservas de Entradas
 
-Proyecto completo de sistema de reservas de entradas para cine /eventos , desarrollado con 
-. NET 8 +C#+HTML+CSS+JS+SQL Server, con arquitectura limpia y patrones de diseño.
+Sistema web de reservas de entradas para cine y eventos, desarrollado con ASP.NET Core 8, C#, Entity Framework Core, SQL Server y tecnologías web.
 
-## TECNOLOGIAS
-Backend: ASP.NET Core Web API (.NET 8), C#, Entity Framework Core, SQL Server
-Base de Datos: SQL Server/LocalDB con Entity Framework Core
-Frontend: HTML, CSS, JavaScript (vanilla sin frameworks), Bootstrap 5
-Arquitectura: Arquitectura limpia (Clean Architecture) con separación de capas y principios SOLID
-(Domain, Application, Infrastructure, Presentation)
+El proyecto permite gestionar el proceso de reserva de entradas mediante una API REST y una interfaz de usuario independiente, integrando persistencia de datos, validaciones y administración de reservas.
 
-## ESTRUCTURA DEL PROYECTO
+Desarrollado como proyecto de aprendizaje y práctica de desarrollo de aplicaciones web, aplicando conceptos de arquitectura de software, separación de responsabilidades y principios SOLID.
+
+---
+
+🎯 Objetivo del proyecto
+
+Desarrollar una aplicación web que permita administrar reservas de entradas para películas y eventos, ofreciendo una experiencia de usuario sencilla y una estructura backend organizada.
+
+El sistema integra una API REST con una interfaz frontend que consume sus servicios para realizar las operaciones correspondientes.
+
+✨ Funcionalidades principales
+
+- Listado de películas y eventos disponibles.
+- Selección de asientos y cantidad de entradas.
+- Gestión de reservas.
+- Confirmación y cancelación de reservas.
+- Temporizador de sesión para mantener activa una reserva durante un período limitado.
+- Auditoría de cambios y registro de transacciones.
+- Comunicación entre frontend y backend mediante API REST.
+- Configuración de CORS para permitir la comunicación entre aplicaciones separadas.
+
+🛠️ Tecnologías utilizadas
+
+Área| Tecnologías
+Backend| C#, ASP.NET Core Web API, .NET 8
+ORM| Entity Framework Core
+Base de datos| SQL Server / LocalDB
+Frontend| HTML5, CSS3, JavaScript
+Framework visual| Bootstrap 5
+Arquitectura| Clean Architecture
+Principios de diseño| SOLID
+Herramientas| Visual Studio, VS Code, Swagger
+
+🏗️ Arquitectura del proyecto
+
+El proyecto utiliza una organización por capas, buscando separar las responsabilidades de la aplicación y facilitar su mantenimiento.
+
+- Domain: entidades y reglas centrales del dominio.
+- Application: lógica y casos de uso de la aplicación.
+- Infrastructure: persistencia, repositorios y acceso a datos.
+- API: configuración, exposición de endpoints y comunicación con el exterior.
+- Frontend: interfaz de usuario desarrollada con tecnologías web.
+
+📁 Estructura de carpetas
 
 TicketSystem2.Api/
-|----FrontEnd/ #Interfaz de usuario (HTML, CSS, JS)
-|    |----index.html #Página principal de la aplicación
-|    |----css/
-|    |     |----styles.css #Estilos CSS para la interfaz de usuario
-|    |-----js/
-|          |---api.js #Archivo JavaScript para manejar las llamadas a la API
-|          |---app.js #Archivo JavaScript principal para la lógica de la interfaz de usuario
-|----Application/ #Capa de aplicación (lógica de negocio)
-|----Domain/ #Capa de dominio (entidades y lógica de negocio)
-|----Infrastructure/ #Capa de infraestructura (acceso a datos, servicios externos)Persistencia y repositorios
-|----Program.cs #Archivo principal de configuración y arranque de la aplicación
-|----appsettings.json #Archivo de configuración de la aplicación y cadena de conexión.
-|----.gitignore #Archivo para ignorar archivos y carpetas en el control de versiones por git.
+│
+├── FrontEnd/
+│   ├── index.html
+│   ├── css/
+│   │   └── styles.css
+│   └── js/
+│       ├── api.js
+│       └── app.js
+│
+├── Application/
+│
+├── Domain/
+│
+├── Infrastructure/
+│
+├── Program.cs
+├── appsettings.json
+└── .gitignore
 
+⚙️ Instalación y ejecución
 
-## COMO EJECUTAR EL PROYECTO
-1. Backend: Abrir el proyecto en Visual Studio 2022 o superior, restaurar los paquetes NuGet y ejecutar la aplicación. Esto iniciará el servidor web y la API RESTful.F5
-2. Base de Datos: Asegúrate de tener SQL Server o LocalDB instalado y configurado. La cadena de conexión se encuentra en el archivo appsettings.json.
-"Update-Database" en la consola del Administrador de paquetes NuGet para crear la base de datos y las tablas necesarias.
-3. Frontend: Abrir el archivo index.html en un navegador web para acceder a la interfaz de usuario. Asegúrate de que el backend esté en ejecución para que las llamadas a la API funcionen correctamente.
-Abrir FrontEnd/index.html en VS Code -->Live server (go live).
-4.Swagger: https://localhost:7239/swagger/index.html para probar los endpoints de la API RESTful.
+Requisitos previos
 
-## FUNCIONALIDADES:
-Listado de eventos y películas disponibles para reserva.
-Selección de asientos y cantidad de entradas.
-Temporizador de sesión para mantener la reserva activa por un tiempo limitado.
-Confirmar/cancelar reservas.
-Auditoria de cambios y registro de transacciones.
-CORS configurado para frontend separado del backend.
+- Visual Studio 2022 o superior.
+- .NET 8 SDK.
+- SQL Server o SQL Server LocalDB.
+- Entity Framework Core Tools.
+- Visual Studio Code y Live Server (para ejecutar el frontend, si se utiliza esta modalidad).
 
----------------------------------------------
-## DESARROLLADO COMO PROYECTO DE APRENDIZAJE Y PRÁCTICA DE DESARROLLO DE APLICACIONES WEB CON .NET 8, C#, HTML, CSS, JS Y SQL SERVER.
-------------2026-------------------------------------
+1. Obtener el proyecto
 
+Clonar el repositorio:
 
+git clone https://github.com/SILVIALAMAS/BackEnd-FrontEnd.git
+
+Abrir la solución o el proyecto backend en Visual Studio.
+
+2. Configurar la base de datos
+
+Verificar la cadena de conexión en "appsettings.json" y configurar SQL Server o LocalDB.
+
+Desde la consola del Administrador de paquetes NuGet, ejecutar:
+
+Update-Database
+
+Este comando aplica las migraciones existentes y crea o actualiza la base de datos.
+
+3. Ejecutar el backend
+
+- Restaurar los paquetes NuGet.
+- Compilar el proyecto.
+- Ejecutar la aplicación desde Visual Studio utilizando F5.
+
+La API quedará disponible según la configuración local del proyecto.
+
+4. Ejecutar el frontend
+
+Abrir la carpeta "FrontEnd" en Visual Studio Code.
+
+Ejecutar "index.html" utilizando la extensión Live Server.
+
+Es necesario que el backend esté en funcionamiento para que las solicitudes a la API puedan procesarse correctamente.
+
+5. Probar la API con Swagger
+
+Con el backend iniciado, acceder a:
+
+https://localhost:7239/swagger/index.html
+
+La dirección corresponde a la configuración local indicada para este proyecto.
+
+---
+
+🧠 Conceptos aplicados
+
+- Desarrollo de servicios web mediante ASP.NET Core Web API.
+- Separación de responsabilidades por capas.
+- Persistencia de datos mediante Entity Framework Core.
+- Operaciones sobre bases de datos SQL Server.
+- Comunicación frontend-backend mediante solicitudes HTTP.
+- Organización del código y aplicación de principios SOLID.
+- Gestión de reservas y registro de operaciones.
+
+👩‍💻 Autora
+
+Silvia Lamas
+
+Analista Programadora | Full Stack Developer
+
+- GitHub: "SILVIALAMAS" (https://github.com/SILVIALAMAS)
+- LinkedIn: "Perfil profesional" (https://www.linkedin.com/in/silvia-lamas-90a6b9229/)
+- Email: sillamas82@gmail.com
+
+---
+
+⭐ Proyecto de aprendizaje y práctica de desarrollo de aplicaciones web — 2026.
